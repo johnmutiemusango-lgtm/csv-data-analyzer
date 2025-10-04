@@ -1,0 +1,170 @@
+
+    <html>
+    <head>
+        <title>Data Analysis Report - financial_report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1 { color: #2E86C1; }
+            img { margin: 10px 0; border-radius: 8px; max-width: 100%; }
+        </style>
+    </head>
+    <body>
+        <h1>Data Analysis Report</h1>
+        <p><b>Input File:</b> 016 financial position-2.xlsx</p>
+        <h2>Dataset Summary</h2><p>Rows: 133<br>Columns: 7</p><h3>Missing Values</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Missing Values</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Money in Bank</th>
+      <td>121</td>
+    </tr>
+    <tr>
+      <th>Monthly Installment</th>
+      <td>67</td>
+    </tr>
+    <tr>
+      <th>Plot Value</th>
+      <td>50</td>
+    </tr>
+    <tr>
+      <th>Owed to Own</th>
+      <td>49</td>
+    </tr>
+    <tr>
+      <th>Transactions</th>
+      <td>14</td>
+    </tr>
+    <tr>
+      <th>Balance</th>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>Month</th>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table><h3>Summary Statistics</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>unique</th>
+      <th>top</th>
+      <th>freq</th>
+      <th>mean</th>
+      <th>std</th>
+      <th>min</th>
+      <th>25%</th>
+      <th>50%</th>
+      <th>75%</th>
+      <th>max</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Month</th>
+      <td>131</td>
+      <td>95</td>
+      <td>Transaction Costs</td>
+      <td>15</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>Money in Bank</th>
+      <td>12.0</td>
+      <td>4.0</td>
+      <td>256588.0</td>
+      <td>7.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>Transactions</th>
+      <td>119.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>252.798319</td>
+      <td>65071.288135</td>
+      <td>-250000.0</td>
+      <td>-18580.0</td>
+      <td>-310.0</td>
+      <td>30000.0</td>
+      <td>286164.0</td>
+    </tr>
+    <tr>
+      <th>Balance</th>
+      <td>130.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>104365.946154</td>
+      <td>86948.408818</td>
+      <td>19705.0</td>
+      <td>37163.0</td>
+      <td>78949.0</td>
+      <td>133477.25</td>
+      <td>322718.0</td>
+    </tr>
+    <tr>
+      <th>Monthly Installment</th>
+      <td>66.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>28484.848485</td>
+      <td>54065.271784</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>60000.0</td>
+      <td>250000.0</td>
+    </tr>
+    <tr>
+      <th>Plot Value</th>
+      <td>83.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>370361.445783</td>
+      <td>179052.014402</td>
+      <td>0.0</td>
+      <td>250000.0</td>
+      <td>370000.0</td>
+      <td>490000.0</td>
+      <td>730000.0</td>
+    </tr>
+    <tr>
+      <th>Owed to Own</th>
+      <td>84.0</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>476904.761905</td>
+      <td>362919.80657</td>
+      <td>0.0</td>
+      <td>177500.0</td>
+      <td>350000.0</td>
+      <td>790000.0</td>
+      <td>1400000.0</td>
+    </tr>
+  </tbody>
+</table>
+        <h3>Charts</h3>
+    <img src="assets/Balance_hist.png" alt="Balance_hist.png"><br><img src="assets/correlation_heatmap.png" alt="correlation_heatmap.png"><br><img src="assets/Monthly Installment_hist.png" alt="Monthly Installment_hist.png"><br><img src="assets/Owed to Own_hist.png" alt="Owed to Own_hist.png"><br><img src="assets/Plot Value_hist.png" alt="Plot Value_hist.png"><br><img src="assets/Transactions_hist.png" alt="Transactions_hist.png"><br></body></html>
